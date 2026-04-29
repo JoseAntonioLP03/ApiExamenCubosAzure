@@ -19,4 +19,3 @@ namespace ApiExamenCubosAzure.Models
         public int Precio { get; set; }
     }
 }
-//
